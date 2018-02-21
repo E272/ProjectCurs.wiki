@@ -1,1 +1,1 @@
-Welcome to the ProjectCurs wiki!
+ЗДАРОВА СУЧАРЫ!!
